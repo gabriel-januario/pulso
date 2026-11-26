@@ -21,7 +21,7 @@
 
 ## Resumo executivo
 
-| | |
+| Etapa | Descrição |
 |---|---|
 | **Problema** | A gestão precisava saber quanto da capacidade estava sendo usada e onde estavam as perdas. Os dados existiam no ERP, mas o apontamento bruto não respondia à pergunta e cada fechamento exigia horas de planilha. |
 | **Solução** | Um motor de indicadores com regras de negócio explícitas e testadas, sobre um banco relacional, com 16 telas de análise, simulador de cenários e relatórios em PDF e Excel. |
